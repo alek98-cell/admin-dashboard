@@ -1,5 +1,6 @@
 * {
     font-family: 'Courier New', Courier, monospace;
+    border: none;
 }
 
 body {
@@ -16,7 +17,87 @@ body {
 .header {
     grid-column: 2/4;
     grid-row: 1/2;
-    background-color: aqua;
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    grid-template-rows: 2fr 3fr;
+    z-index: 5;
+    position: relative;
+    box-shadow: 0dvb 0dvb 1dvb black;
+}
+
+.header .icon {
+    height: 4dvb;
+}
+
+.profilePicture {
+    border-radius: 50%;
+}
+
+.profile .profilePicture {
+    height: 4dvh;
+    width: auto;
+}
+
+.greeting .profilePicture {
+    height: 6dvh;
+    width: auto;
+}
+
+.searchbar {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3dvb;
+    padding: 1dvb;
+}
+
+.searchbar input {
+    height: 4dvb;
+    width: 30dvw;
+    border-radius: 2dvb;
+    background-color: rgb(215 215 215 / 1);
+}
+
+.profile {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3dvb;
+    padding: 1dvb;
+}
+
+.greeting {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 3dvb;
+    padding: 1dvb;
+    padding-left: 4dvb;
+}
+
+.buttons {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3dvb;
+    padding: 1dvb;
+    padding-right: 4dvb;
+}
+
+.buttons button {
+    height: 3dvb;
+    width: 10dvb;
+    border-radius: 1.5dvb;
+    background-color: rgb(20 70 255 / 1);
+    color: white;
 }
 
 .sidebar {
@@ -28,6 +109,8 @@ body {
     padding: 20px;
     gap: 60px;
     object-fit: contain;
+    z-index: 6;
+    position: relative;
 }
 
 .sidebar > div {
@@ -67,17 +150,17 @@ body {
 .projectList {
     grid-column: 2/3;
     grid-row: 2/4;
-    background-color: black;
+    background-color: rgb(215 215 215 / 1);
 }
 
 .announcements {
     grid-column: 3/4;
     grid-row: 2/3;
-    background-color: blueviolet;
+    background-color: rgb(215 215 215 / 1);
 }
 
 .trending {
     grid-column: 3/4;
     grid-row: 3/4;
-    background-color: chartreuse;
+    background-color: rgb(215 215 215 / 1);
 }
