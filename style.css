@@ -151,6 +151,63 @@ body {
     grid-column: 2/3;
     grid-row: 2/4;
     background-color: rgb(215 215 215 / 1);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3dvb 1fr;
+    padding: 2dvb;
+    gap: 2dvb;
+}
+
+.projectHeader {
+    align-self: flex-end;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    margin-left: 2dvb;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.projectContainer {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display: grid;
+    grid-auto-rows: minmax(150px, 1fr);
+    grid-template-columns: 1fr 1fr;
+    gap: 3dvb;
+}
+
+.projectCard {
+    display: flex;
+    flex-direction: column;
+    border-radius: 1.5dvb;
+    border-right: 0.5dvb solid orange;
+    background-color: white;
+    justify-content: space-between;
+    padding: 2dvb;
+}
+
+.projectName {
+    font-weight: bolder;
+}
+
+.projectText {
+    font-weight: 500;
+}
+
+.projectIcons {
+    display: flex;
+    gap: 2dvb;
+}
+
+.projectIcons > .icon {
+    height: 3dvh;
+    width: auto;
+    margin-left: auto;
+}
+
+.projectIcons > .icon ~ .icon {
+    margin-left: 0;
+
 }
 
 .announcements {
