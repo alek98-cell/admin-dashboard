@@ -158,7 +158,7 @@ body {
     gap: 2dvb;
 }
 
-.projectHeader {
+.genericHeader {
     align-self: flex-end;
     grid-column: 1/2;
     grid-row: 1/2;
@@ -214,10 +214,59 @@ body {
     grid-column: 3/4;
     grid-row: 2/3;
     background-color: rgb(215 215 215 / 1);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3dvb 1fr;
+    padding: 2dvb;
+    gap: 2dvb;
+}
+
+.announcementsContainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;
+    padding: 2dvb;
+    background-color: white;
+    border-radius: 1.5dvb;
+}
+
+.announcementsContainer > div {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1dvb;
+    text-align: center;
+}
+
+.announcementsContainer > div ~ div {
+    border-top: 0.2dvb solid rgb(215 215 215 / 1);
 }
 
 .trending {
     grid-column: 3/4;
     grid-row: 3/4;
     background-color: rgb(215 215 215 / 1);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3dvb 1fr;
+    padding: 2dvb;
+    gap: 2dvb;
+}
+
+.trendingContainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;
+    padding: 2dvb;
+    background-color: white;
+    border-radius: 1.5dvb;
+}
+
+.trendingContainer > div {
+    margin-left: 2dvb;
+    margin-right: 2dvb;
+    width: 100%;
+}
+
+.trendingContainer > div ~ div {
+    border-top: 0.2dvb solid rgb(215 215 215 / 1);
 }
