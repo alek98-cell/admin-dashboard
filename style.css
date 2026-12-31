@@ -156,6 +156,7 @@ body {
     grid-template-rows: 3dvb 1fr;
     padding: 2dvb;
     gap: 2dvb;
+    font-size: 1.8dvb;
 }
 
 .genericHeader {
